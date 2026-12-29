@@ -29,7 +29,44 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 ---
 
 ## 💻 Program
+```
+from abc import ABC, abstractmethod
 
+class Shape(ABC):
+
+    @abstractmethod
+    def calculate_area(self):
+        pass
+
+class Rectangle(Shape):
+
+    def __init__(self):
+        self.length = 10
+        self.breadth = 5
+
+    def calculate_area(self):
+        area = self.length * self.breadth
+        print(f"The area of the rectangle is: {area}")
+
+class Circle(Shape):
+
+    def __init__(self):
+        self.radius = 7
+
+    def calculate_area(self):
+        area = 3.14 * self.radius * self.radius
+        print(f"The area of the circle is: {area}")
+
+r = Rectangle()
+c = Circle()
+
+r.calculate_area()
+c.calculate_area()
+```
 ## Output
 
+<img width="925" height="228" alt="image" src="https://github.com/user-attachments/assets/e1df3771-f206-444b-bb76-f1cfa9cc304c" />
+
+
 ## Result
+Thus, the Python program to implement an abstract class with abstract methods using inheritance was successfully implemented and executed, and the output was verified.
